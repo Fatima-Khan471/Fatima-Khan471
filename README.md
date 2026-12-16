@@ -51,7 +51,8 @@ These are academic and learning projects. Repository links will be added as each
 - Features include menu management, e-wallet functions, cancellations/refunds and feedback.
 
 ### 4. Urban Air Quality Analytics
-**R · RStudio · Data Analytics**
+**R · RStudio · Data Analytics**  
+[View project documentation](projects/urban-air-quality-analytics/README.md)
 - Analysed PM2.5 air-pollution and weather data from five monitoring stations in Beijing.
 - Explored data analysis and predictive modelling approaches.
 

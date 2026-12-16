@@ -1,0 +1,18 @@
+# Local data and sensitive files
+data/raw/
+data/private/
+*.RData
+*.rds
+.Rhistory
+.Rproj.user/
+
+# Generated analysis outputs (add selected public figures/reports deliberately)
+*.csv
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# OS/editor files
+.DS_Store
+Thumbs.db
